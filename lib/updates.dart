@@ -46,11 +46,24 @@ class Updates extends StatelessWidget {
                 "Add Status",
                 style: TextStyle(fontSize: 17, fontWeight: FontWeight.bold),
               ),
-              leading: CircleAvatar(
-                radius: 50,
-                backgroundImage: NetworkImage(
-                  "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQNKKaUF_LBpGJRIz1_54wbDIskH2Zjmrp9iA&s",
-                ),
+              leading: Stack(
+                children: [
+                  CircleAvatar(
+                    radius: 28,
+                    backgroundImage: NetworkImage(
+                      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQNKKaUF_LBpGJRIz1_54wbDIskH2Zjmrp9iA&s",
+                    ),
+                  ),
+                  Positioned(
+                    right: 0,
+                    bottom: 0,
+                    child: CircleAvatar(
+                      radius: 10,
+                      backgroundColor: Colors.green,
+                      child: Icon(Icons.add, size: 14, color: Colors.white),
+                    ),
+                  ),
+                ],
               ),
               subtitle: Text("Disappears after 24 hours"),
             ),
@@ -68,7 +81,7 @@ class Updates extends StatelessWidget {
               leading: CircleAvatar(
                 radius: 50,
                 backgroundImage: NetworkImage(
-                  "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQNKKaUF_LBpGJRIz1_54wbDIskH2Zjmrp9iA&s",
+                  "https://tse1.mm.bing.net/th/id/OIP.5n77kao7C2EWZqrKBSdlIAHaHf?cb=thfc1falcon2&rs=1&pid=ImgDetMain&o=7&rm=3",
                 ),
               ),
               subtitle: Text("1:50 pm"),
@@ -82,7 +95,7 @@ class Updates extends StatelessWidget {
               leading: CircleAvatar(
                 radius: 50,
                 backgroundImage: NetworkImage(
-                  "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQNKKaUF_LBpGJRIz1_54wbDIskH2Zjmrp9iA&s",
+                  "https://wallpapers.com/images/hd/whatsapp-dp-pictures-wxd7k31uwul9486h.jpg",
                 ),
               ),
               subtitle: Text("2:12 pm"),
@@ -90,13 +103,13 @@ class Updates extends StatelessWidget {
 
             ListTile(
               title: Text(
-                "Meenu",
+                "Sheena",
                 style: TextStyle(fontSize: 17, fontWeight: FontWeight.bold),
               ),
               leading: CircleAvatar(
                 radius: 50,
                 backgroundImage: NetworkImage(
-                  "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQNKKaUF_LBpGJRIz1_54wbDIskH2Zjmrp9iA&s",
+                  "https://thf.bing.com/th/id/OIP.7v71NzmdMeytaqyVVgt45AHaHa?w=187&h=150&c=6&o=7&cb=thfc1falcon2&dpr=1.3&pid=1.7&rm=3",
                 ),
               ),
               subtitle: Text("11:00 am"),

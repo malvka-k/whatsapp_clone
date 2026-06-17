@@ -157,7 +157,7 @@ class Chats extends StatelessWidget {
             leading: CircleAvatar(
               radius: 50,
               backgroundImage: NetworkImage(
-                "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQNKKaUF_LBpGJRIz1_54wbDIskH2Zjmrp9iA&s",
+                "https://wallpapers.com/images/hd/whatsapp-dp-pictures-wxd7k31uwul9486h.jpg",
               ),
             ),
             subtitle: Text("heyyy!!"),
@@ -168,7 +168,7 @@ class Chats extends StatelessWidget {
             leading: CircleAvatar(
               radius: 50,
               backgroundImage: NetworkImage(
-                "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQNKKaUF_LBpGJRIz1_54wbDIskH2Zjmrp9iA&s",
+                "https://thf.bing.com/th/id/OIP.7v71NzmdMeytaqyVVgt45AHaHa?w=187&h=150&c=6&o=7&cb=thfc1falcon2&dpr=1.3&pid=1.7&rm=3",
               ),
             ),
             subtitle: Text("hello"),
@@ -179,7 +179,7 @@ class Chats extends StatelessWidget {
             leading: CircleAvatar(
               radius: 50,
               backgroundImage: NetworkImage(
-                "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQNKKaUF_LBpGJRIz1_54wbDIskH2Zjmrp9iA&s",
+                "https://thf.bing.com/th/id/OIP.NJiq6uXrVb2e-HGBJGHbWgHaHO?w=195&h=190&c=7&r=0&o=7&cb=thfc1falcon2&dpr=1.3&pid=1.7&rm=3",
               ),
             ),
             subtitle: Text("hiiiii!"),
@@ -190,7 +190,7 @@ class Chats extends StatelessWidget {
             leading: CircleAvatar(
               radius: 50,
               backgroundImage: NetworkImage(
-                "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQNKKaUF_LBpGJRIz1_54wbDIskH2Zjmrp9iA&s",
+                "https://tse1.mm.bing.net/th/id/OIP.5n77kao7C2EWZqrKBSdlIAHaHf?cb=thfc1falcon2&rs=1&pid=ImgDetMain&o=7&rm=3",
               ),
             ),
             subtitle: Text("How r you"),

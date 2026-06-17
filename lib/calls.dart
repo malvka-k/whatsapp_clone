@@ -118,7 +118,7 @@ class Calls extends StatelessWidget {
                 leading: CircleAvatar(
                   radius: 50,
                   backgroundImage: NetworkImage(
-                    "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQNKKaUF_LBpGJRIz1_54wbDIskH2Zjmrp9iA&s",
+                    "https://wallpapers.com/images/hd/whatsapp-dp-pictures-wxd7k31uwul9486h.jpg",
                   ),
                 ),
                 subtitle: Row(
@@ -138,13 +138,13 @@ class Calls extends StatelessWidget {
                 leading: CircleAvatar(
                   radius: 50,
                   backgroundImage: NetworkImage(
-                    "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQNKKaUF_LBpGJRIz1_54wbDIskH2Zjmrp9iA&s",
+                    "https://thf.bing.com/th/id/OIP.7v71NzmdMeytaqyVVgt45AHaHa?w=187&h=150&c=6&o=7&cb=thfc1falcon2&dpr=1.3&pid=1.7&rm=3",
                   ),
                 ),
                 subtitle: Row(
                   children: [
                     Icon(Icons.call_made_outlined,color: Colors.green,),
-                    Text("today,11.41am"),
+                    Text("15 june,11.41am"),
                   ],
                 ),
                 trailing: Icon(Icons.video_call),
@@ -152,22 +152,42 @@ class Calls extends StatelessWidget {
 
                ListTile(
                 title: Text(
-                  "sidharth&Sheena",
+                  "sivapriya",
                   style: TextStyle(fontSize: 17, fontWeight: FontWeight.bold),
                 ),
                 leading: CircleAvatar(
                   radius: 50,
                   backgroundImage: NetworkImage(
-                    "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQNKKaUF_LBpGJRIz1_54wbDIskH2Zjmrp9iA&s",
+                    "https://thf.bing.com/th/id/OIP.NJiq6uXrVb2e-HGBJGHbWgHaHO?w=195&h=190&c=7&r=0&o=7&cb=thfc1falcon2&dpr=1.3&pid=1.7&rm=3",
                   ),
                 ),
                 subtitle: Row(
                   children: [
                     Icon(Icons.call_received,color: Colors.red,),
-                    Text("today,11.41am"),
+                    Text("12 june,11.41am"),
                   ],
                 ),
                 trailing: Icon(Icons.video_call),
+              ),
+
+              ListTile(
+                title: Text(
+                  "Sheena",
+                  style: TextStyle(fontSize: 17, fontWeight: FontWeight.bold,color: Colors.red),
+                ),
+                leading: CircleAvatar(
+                  radius: 50,
+                  backgroundImage: NetworkImage(
+                    "https://tse1.mm.bing.net/th/id/OIP.5n77kao7C2EWZqrKBSdlIAHaHf?cb=thfc1falcon2&rs=1&pid=ImgDetMain&o=7&rm=3",
+                  ),
+                ),
+                subtitle: Row(
+                  children: [
+                    Icon(Icons.call_made_outlined,color: Colors.green,),
+                    Text("10 june,11.41am"),
+                  ],
+                ),
+                trailing: Icon(Icons.call),
               ),
 
 
@@ -178,7 +198,7 @@ class Calls extends StatelessWidget {
       
       floatingActionButton: FloatingActionButton(
         onPressed: () {},
-        backgroundColor: Colors.green,
+        backgroundColor: Colors.green,foregroundColor: Colors.white,
         child: Icon(Icons.add_call),
       )
     );
